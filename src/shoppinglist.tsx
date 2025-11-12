@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./shoppingList.css"; 
+import "./ShoppingList.css"; 
 
 interface Item {
   name: string;

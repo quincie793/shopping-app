@@ -1,5 +1,5 @@
 import React from "react";
-import ShoppingList from "./shoppinglist";
+import ShoppingList from "./ShoppingList";
 import "./ShoppingList.css";
 
 const App: React.FC = () => {
